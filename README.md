@@ -22,6 +22,18 @@ php artisan key:generate
 php artisan serve
 ```
 
+## Canlı Yayınlar
+
+| Platform | Adres | Dal |
+|---|---|---|
+| GCP Compute Engine (Laravel) | Ödev değerlendirmesi sonrası VM kapatılacağı için adres geçicidir | `main` (`v1-monolit`) |
+| Cloudflare Workers | https://gunun-sozu.ismailerdince.workers.dev | `workers` (`v2-workers`) |
+
+## Workers Sürümü
+
+Aynı projenin Workers uyumlu sürümü `workers` dalındadır:
+https://github.com/erdincekiztas/gunun-sozu-laravel-node/tree/workers
+
 ## Ayrık Mimari (API + Bağımsız Frontend)
 
 Öğrenme egzersizi olarak ödev sonrası `ayrik-mimari` dalında hazırlanacak.
